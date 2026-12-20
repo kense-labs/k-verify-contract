@@ -1,6 +1,6 @@
 # k-verify-contract
 
-K0863 · 前后置条件描述 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0863 · 前后置条件描述 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 前后置条件契约求值器，严格校验前提成立时后置必须成立，超时或未决一律按失败闭环处理。
 
@@ -11,7 +11,7 @@ K0863 · 前后置条件描述 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_contract;`：
 
 ```sh
-k add kense-labs/k-verify-contract --version "^0.1.0"
+k add kense-labs/k-verify-contract --version "^0.1.1"
 k lock
 k audit
 ```
