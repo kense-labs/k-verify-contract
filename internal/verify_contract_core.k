@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_contract_core;
 
 import std;
 

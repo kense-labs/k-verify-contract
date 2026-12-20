@@ -1,7 +1,7 @@
 namespace verify_contract;
 
 import std;
-import .internal.core;
+import .internal.verify_contract_core;
 
 struct ContractVerdict {
     ok:      bool = false,
@@ -27,7 +27,7 @@ fn check_contract(pre: bool, post: bool, timed_out: bool, strict_pre: bool) -> C
         }
         return ContractVerdict { ok: true, rc: 0, vacuous: true };
     }
-    if !core::implies(pre, post) {
+    if !verify_contract_core::implies(pre, post) {
         return ContractVerdict { ok: false, rc: 2, vacuous: false };
     }
     return ContractVerdict { ok: true, rc: 0, vacuous: false };
