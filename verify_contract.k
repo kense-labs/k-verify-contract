@@ -9,7 +9,7 @@ struct ContractVerdict {
     vacuous: bool = false,
 }
 
-fn contract_diagnostic(rc: i64) -> const u8[:] {
+inline fn contract_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "contract_check_timed_out"; }
     if rc == 2 { return "postcondition_violated"; }
@@ -17,7 +17,7 @@ fn contract_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn check_contract(pre: bool, post: bool, timed_out: bool, strict_pre: bool) -> ContractVerdict {
+inline fn check_contract(pre: bool, post: bool, timed_out: bool, strict_pre: bool) -> ContractVerdict {
     if timed_out {
         return ContractVerdict { ok: false, rc: 1, vacuous: false };
     }
